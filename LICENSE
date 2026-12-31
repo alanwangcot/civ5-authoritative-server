@@ -1,16 +1,16 @@
-# Hextech Mayhem Noncommercial + NO CLAUDE License 1.0
+# Noncommercial + NO CLAUDE License 1.0
 
-SPDX-License-Identifier: LicenseRef-Hextech-Mayhem-NC-NoClaude-1.0
+SPDX-License-Identifier: LicenseRef-NC-NoClaude-1.0
 
 Required Notice: Copyright (c) 2026 Alan Wang (https://github.com/alanwangcot/civ5-authoritative-server)
 
 ## 1. Scope and permission
 
 Alan Wang (the "Licensor") offers these terms for his original work in
-civ5-authoritative-server (the "Work"), the multiplayer server of Hextech
-Mayhem. This includes the game DLL changes, server, client, screens,
-tests, documentation, and other original material he has the right to
-license.
+civ5-authoritative-server (the "Work"), an authoritative multiplayer
+server for Civilization V: Brave New World. This includes the game DLL
+changes, server, client, screens, tests, documentation, and other
+original material he has the right to license.
 
 The game, Firaxis SDK, EUI and other third-party material remain subject
 to their own terms. This license covers only the Licensor's original

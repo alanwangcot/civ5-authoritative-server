@@ -27,6 +27,6 @@
 
 ## 许可
 
-`host/` 以外的内容采用 [Hextech Mayhem Noncommercial + NO CLAUDE License 1.0](LICENSE)，可免费用于任何非商业用途。`host/` 修改自 GPL 程序，采用 [GPL-3.0-only](LICENSES/GPL-3.0.txt)。第三方内容见[声明](NOTICE.md)。
+`host/` 以外的内容采用 [Noncommercial + NO CLAUDE License 1.0](LICENSE)，可免费用于任何非商业用途。`host/` 修改自 GPL 程序，采用 [GPL-3.0-only](LICENSES/GPL-3.0.txt)。第三方内容见[声明](NOTICE.md)。
 
 本项目与 Firaxis Games、2K 及 Take-Two 无关。

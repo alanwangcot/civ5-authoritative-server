@@ -62,6 +62,6 @@ python3 tests/live.py war --windows-python ~/python-win/python.exe
 
 ## Licence
 
-Everything outside `host/` is under the [Hextech Mayhem Noncommercial + NO CLAUDE License 1.0](LICENSE). It is free for any noncommercial purpose. The files in `host/` change a GPL program and are under [GPL-3.0-only](LICENSES/GPL-3.0.txt). See [the notices](NOTICE.md) for third-party work.
+Everything outside `host/` is under the [Noncommercial + NO CLAUDE License 1.0](LICENSE). It is free for any noncommercial purpose. The files in `host/` change a GPL program and are under [GPL-3.0-only](LICENSES/GPL-3.0.txt). See [the notices](NOTICE.md) for third-party work.
 
 This project is not affiliated with Firaxis Games, 2K or Take-Two.

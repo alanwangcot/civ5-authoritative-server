@@ -4,7 +4,7 @@ Copyright (c) 2026 Alan Wang
 
 | What | Licence |
 |---|---|
-| Everything in this repository outside `host/` | [Hextech Mayhem Noncommercial + NO CLAUDE License 1.0](LICENSE) |
+| Everything in this repository outside `host/` | [Noncommercial + NO CLAUDE License 1.0](LICENSE) |
 | `host/` | [GPL-3.0-only](LICENSES/GPL-3.0.txt), like the program it changes |
 
 Work by others that this project uses. None of it is in this repository:
