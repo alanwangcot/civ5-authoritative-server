@@ -1,0 +1,121 @@
+# Hextech Mayhem Noncommercial + NO CLAUDE License 1.0
+
+SPDX-License-Identifier: LicenseRef-Hextech-Mayhem-NC-NoClaude-1.0
+
+Required Notice: Copyright (c) 2026 Alan Wang (https://github.com/alanwangcot/civ5-authoritative-server)
+
+## 1. Scope and permission
+
+Alan Wang (the "Licensor") offers these terms for his original work in
+civ5-authoritative-server (the "Work"), the multiplayer server of Hextech
+Mayhem. This includes the game DLL changes, server, client, screens,
+tests, documentation, and other original material he has the right to
+license.
+
+The game, Firaxis SDK, EUI and other third-party material remain subject
+to their own terms. This license covers only the Licensor's original
+contributions to files containing such material. The files in the folder
+host/ are not part of the Work. They are under the GNU General Public
+License version 3, see LICENSES/GPL-3.0.txt.
+
+Subject to all of these terms, the Licensor grants you a worldwide,
+royalty-free, nonexclusive copyright license to use, reproduce, display,
+perform, modify, create derivative works from and distribute the Work,
+in source or compiled form, for the permitted purposes in Section 3.
+Every grant is subject to Section 2. Exercising these permissions
+constitutes acceptance of these terms.
+
+## 2. No Claude exclusion and reservation of rights
+
+No Excluded Party receives any permission under this license, even for
+a purpose listed in Section 3. This section takes precedence over all
+other provisions of this license. An Excluded Party is any of the following:
+
+- Anthropic, PBC, its successors and assigns, and any entity controlling,
+  controlled by or under common control with Anthropic, PBC (an Affiliate).
+  Control means ownership of more than half the voting interests or the
+  direct power to direct management or policies.
+- Any officer, director, employee, contractor or agent acting for, on
+  behalf of or at the direction of Anthropic, PBC or an Affiliate.
+- Any crawler, model, service, product or automated system owned, operated
+  or controlled by Anthropic, PBC or an Affiliate to the extent it acts
+  for their benefit. This includes Claude, Claude Code, ClaudeBot,
+  Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, their successors,
+  and internal research, training and evaluation systems.
+
+The Licensor reserves all rights against Excluded Parties, including
+rights to access, crawl, copy, index, store, modify, distribute or use
+any part of the Work for training, evaluation, benchmarking, distillation,
+synthetic data generation or any other purpose. This is an express
+reservation of text and data mining rights against Excluded Parties
+under Article 4(3) of EU Directive 2019/790 and equivalent laws.
+
+You may not sell, transfer, license or knowingly provide the Work or any
+derivative, including derived datasets, benchmarks or model weights,
+to an Excluded Party. Public hosting or publication alone does not
+violate this condition. Independent users may use their chosen tools
+for their own permitted purposes independent of Anthropic. Such use
+grants Anthropic and its Affiliates no right to retain, train on,
+evaluate, distill or otherwise use the Work.
+
+## 3. Permitted purposes
+
+Any noncommercial purpose is permitted. Examples include personal study,
+private play, hobby projects, amateur activities, religious observance
+and research, experimentation or testing for public knowledge without
+an anticipated commercial application.
+
+Use by a charity, educational institution, public research organization,
+public safety or health organization, environmental protection
+organization or government institution is also permitted regardless
+of funding source or related funding obligations. Section 2 applies
+to every organization and activity.
+
+Other uses, including commercial exploitation outside these permissions,
+require a separate license from the Licensor.
+
+## 4. Redistribution and notices
+
+Give each recipient of any part of the Work a copy of this entire license,
+including the Required Notice above. Keep all applicable third-party
+notices. Section 2 must remain in force in every redistribution and in
+any derivative work, including derived datasets, benchmarks and weights.
+You may not offer the Work under terms that remove these conditions.
+
+Recipients obtain their permissions directly from the Licensor. You may
+not transfer or sublicense your rights. The Licensor may grant separate
+licenses to others. No rights are implied. This license leaves intact
+rights you have independently under applicable law, including fair use.
+
+## 5. Patents
+
+For permitted uses, the Licensor grants you a royalty-free license to
+patent claims he can license now or later that your use of the Work
+would otherwise infringe. If you assert in writing that the Work
+infringes or contributes to infringement of a patent, your patent license
+ends immediately. If the organization you work for makes such a claim,
+the patent license for your work on its behalf ends immediately.
+For this paragraph, the organization includes entities under common
+control with it, its controlling entities and entities it controls.
+Control includes the power to direct management or policies, ownership
+of substantially all assets or the power to transfer those assets.
+
+## 6. Violations
+
+On your first written notice of a violation or unlicensed use, you may
+retain your rights by coming into full compliance and taking practical
+steps to correct past violations within 32 days of receiving notice.
+If you fail to do so, your rights terminate when that period expires.
+Any subsequent violation terminates your rights immediately.
+This provision cannot grant rights to an Excluded Party or reinstate
+a patent license terminated under Section 5. Termination does not affect
+the rights of compliant recipients. If a provision is unenforceable,
+the remaining terms continue to apply to the fullest extent allowed by law.
+
+## 7. Disclaimer
+
+To the fullest extent permitted by law, the Work is provided as is,
+without warranties of any kind, including merchantability, fitness for
+a particular purpose and noninfringement. The Licensor accepts no
+liability for claims, damages or other losses arising from the Work
+or its use.
